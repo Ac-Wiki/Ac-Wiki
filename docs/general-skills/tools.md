@@ -10,6 +10,10 @@
 ## Cross-platform apps
 
 <div class="grid cards" markdown>
+-   ### [ClosedLoop AI CLI](https://closedloop.sh/docs/cli/overview)
+
+    可用于开发项目的工作记录与交接：从命令行读取目标、记录已完成的变更，并检索关联原始来源的反馈。支持 macOS、Linux 和 Windows，需 Node.js 22.12+、账号和工作区设置；反馈检索还需连接数据源或导入资料。免费账号每月包含 100,000 credits，另有付费方案。
+
 -   ### [localsend](https://github.com/localsend/localsend)
 
     LocalSend 是一个开源的、跨平台应用程序，允许你在本地网络上与附近设备分享文件和消息，无需互联网连接。类似于 Mac 的 AirDrop
